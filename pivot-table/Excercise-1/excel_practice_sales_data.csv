@@ -1,0 +1,25 @@
+Order_ID,Order_Date,Customer_Name,City,Category,Product_Name,Unit_Price,Quantity,Discount_Pct,Total_Sales,Payment_Status,Sales_Rep
+ORD-1001,2026-01-05,Al-Nile Construction,Khartoum,Pumps,Centrifugal Pump 5HP,850.0,2,0.05,1615.0,Paid,Ahmed
+ORD-1002,2026-01-08,Red Sea Logistics,Port Sudan,Valves,Gate Valve 4-Inch,120.0,10,0.1,1080.0,Paid,Sara
+ORD-1003,2026-01-12,Omdurman Industrial,Omdurman,Piping,PVC Pipe 6-Inch (6m),45.0,30,0.0,1350.0,Pending,Omar
+ORD-1004,2026-01-15,Blue Nile Agro,Wad Madani,Pumps,Submersible Pump 3HP,620.0,3,0.05,1767.0,Paid,Ahmed
+ORD-1002,2026-01-08,Red Sea Logistics,Port Sudan,Valves,Gate Valve 4-Inch,120.0,10,0.1,1080.0,Paid,Sara
+ORD-1005,2026-01-20,Bahri Engineering,Bahri,Electrical,Control Panel 3-Phase,450.0,4,0.08,1656.0,Overdue,Mona
+ORD-1006,2026-02-02,Al-Nile Construction,Khartoum,Fire Safety,Fire Extinguisher CO2 6kg,75.0,15,0.05,1068.75,Paid,Ahmed
+ORD-1007,2026-02-07,Kassala Farms,Kassala,Pumps,Booster Pump 2HP,340.0,5,0.0,1700.0,Paid,Omar
+ORD-1008,2026-02-11,Omdurman Industrial,Omdurman,Valves,Check Valve 3-Inch,95.0,8,0.05,722.0,Pending,Sara
+ORD-1009,2026-02-14,Gezira Textiles,Wad Madani,Electrical,VFD Inverter 7.5kW,580.0,2,0.1,1044.0,Paid,Mona
+ORD-1006,2026-02-02,Al-Nile Construction,Khartoum,Fire Safety,Fire Extinguisher CO2 6kg,75.0,15,0.05,1068.75,Paid,Ahmed
+ORD-1010,2026-02-19,Red Sea Logistics,Port Sudan,Piping,HDPE Pipe 4-Inch (6m),60.0,25,0.12,1320.0,Overdue,Sara
+ORD-1011,2026-02-25,Bahri Engineering,Bahri,Fire Safety,Sprinkler Head Brass,18.0,50,0.1,810.0,Paid,Mona
+ORD-1012,2026-03-03,Atbara Cement,Atbara,Pumps,Centrifugal Pump 5HP,850.0,4,0.15,2890.0,Paid,Ahmed
+ORD-1013,2026-03-06,Al-Nile Construction,Khartoum,Valves,Butterfly Valve 6-Inch,210.0,6,0.05,1197.0,Pending,Omar
+ORD-1014,2026-03-10,Omdurman Industrial,Omdurman,Electrical,Circuit Breaker 100A,110.0,12,0.0,1320.0,Paid,Mona
+ORD-1012,2026-03-03,Atbara Cement,Atbara,Pumps,Centrifugal Pump 5HP,850.0,4,0.15,2890.0,Paid,Ahmed
+ORD-1015,2026-03-14,Blue Nile Agro,Wad Madani,Piping,PVC Pipe 6-Inch (6m),45.0,40,0.08,1656.0,Overdue,Omar
+ORD-1016,2026-03-18,Kassala Farms,Kassala,Valves,Gate Valve 4-Inch,120.0,7,0.0,840.0,Paid,Sara
+ORD-1017,2026-03-22,Bahri Engineering,Bahri,Pumps,Submersible Pump 3HP,620.0,2,0.05,1178.0,Pending,Ahmed
+ORD-1018,2026-03-25,Red Sea Logistics,Port Sudan,Fire Safety,Fire Hose Reel 30m,290.0,3,0.05,826.5,Paid,Mona
+ORD-1019,2026-03-28,Gezira Textiles,Wad Madani,Piping,HDPE Pipe 4-Inch (6m),60.0,20,0.05,1140.0,Paid,Omar
+ORD-1014,2026-03-10,Omdurman Industrial,Omdurman,Electrical,Circuit Breaker 100A,110.0,12,0.0,1320.0,Paid,Mona
+ORD-1020,2026-03-30,Atbara Cement,Atbara,Electrical,VFD Inverter 7.5kW,580.0,3,0.1,1566.0,Overdue,Sara
